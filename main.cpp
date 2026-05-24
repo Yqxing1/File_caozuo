@@ -12,9 +12,9 @@ BOOL my_writefile()
 }
 int main()
 {
-    //1.Delete the file
+    //1.删除文件
     //DeleteFile(L"C:\\Users\\xing\\Pictures\\1.bmp");
-    //2.Copy a file
+    //2.复制文件
     //CopyFile(L"C:\\Users\\xing\\Pictures\\Screenshots\\1.bmp",L"C:\\Users\\xing\\Pictures\\1.png",FALSE);
     //3.移动文件
     /*if (MoveFile(L"C:\\Users\\xing\\Pictures\\1.bmp", L"C:\\Users\\xing\\Pictures\\Screenshots\\1.bmp")
